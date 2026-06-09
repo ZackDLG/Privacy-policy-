@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LG3 Logistics Driver - Privacy Policy</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 20px;
+            line-height: 1.7;
+            color: #333;
+        }
+
+        h1, h2 {
+            color: #1E3A8A;
+        }
+
+        .container {
+            background: #fff;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+
+        .effective-date {
+            color: gray;
+            font-style: italic;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Privacy Policy for LG3 Logistics Driver</h1>
+
+    <p class="effective-date">
+        Effective Date: June 9, 2026
+    </p>
+
+    <p>
+        LG3 Logistics Driver ("we," "our," or "us") is committed to protecting the privacy
+        of our drivers and users. This Privacy Policy explains how we collect, use,
+        and safeguard your information when you use the LG3 Logistics Driver mobile application.
+    </p>
+
+    <h2>Information We Collect</h2>
+
+    <ul>
+        <li>Name and account information.</li>
+        <li>Email address and phone number.</li>
+        <li>Location data while the application is in use.</li>
+        <li>Delivery and job-related information.</li>
+        <li>Device and diagnostic information used to improve app performance.</li>
+    </ul>
+
+    <h2>How We Use Your Information</h2>
+
+    <ul>
+        <li>To provide delivery and logistics services.</li>
+        <li>To assign and manage delivery requests.</li>
+        <li>To communicate with drivers and customers.</li>
+        <li>To improve the reliability and performance of the application.</li>
+        <li>To comply with legal obligations.</li>
+    </ul>
+
+    <h2>Location Information</h2>
+
+    <p>
+        The app may collect location information while it is being used to facilitate
+        pickup and delivery operations. Location information is used solely for providing
+        logistics services and improving the user experience.
+    </p>
+
+    <h2>Information Sharing</h2>
+
+    <p>
+        LG3 Logistics does not sell personal information. Information may be shared
+        with customers and service providers only as necessary to complete deliveries
+        and operate the platform.
+    </p>
+
+    <h2>Data Security</h2>
+
+    <p>
+        We take reasonable measures to protect user information against unauthorized
+        access, disclosure, alteration, or destruction.
+    </p>
+
+    <h2>Children's Privacy</h2>
+
+    <p>
+        The LG3 Logistics Driver app is not intended for children under the age of 13,
+        and we do not knowingly collect personal information from children.
+    </p>
+
+    <h2>Changes to This Privacy Policy</h2>
+
+    <p>
+        We may update this Privacy Policy from time to time. Any changes will be posted
+        on this page with an updated effective date.
+    </p>
+
+    <h2>Contact Us</h2>
+
+    <p>
+        If you have any questions regarding this Privacy Policy, please contact:
+    </p>
+
+    <p>
+        <strong>LG3 Logistics</strong><br>
+        Email: support@lg3logistics.com
+    </p>
+
+</div>
+
+</body>
+</html>
